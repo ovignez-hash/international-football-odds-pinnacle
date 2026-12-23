@@ -1,182 +1,116 @@
-# ⚽ Timestamped Football Odds incl. Pinnacle — International Competitions: Champions League to World Cup (free sample)
+# ⚽ International Football Opening & Closing Odds — Pinnacle + 4 Books (free sample)
 
-**Free sample: 20 matches out of 11,118.** Same files, same columns, same formats as the full
-product. Only the number of matches differs.
+**Free sample: 20 matches out of 11,543, in the same 142 columns as the full file.**
 
-Most football odds datasets give you one closing number per match. The full product gives you
-**28,943,376 timestamped quotes** from 5 named bookmakers, pre-match and in-play, with the score
-and the match clock on the in-play quotes, plus the opening and the closing of every book and
-market with the exact time each was recorded, and 661,507 dated snapshots from 37 more bookmakers.
+The full file: 11,543 football matches from the World Cup, the Euro, the Champions League and 15 more international competitions, August 2016 to November 30, 2026. Opening and closing odds of Pinnacle (from September 2018), Bet365 (the whole period), Unibet (from April 2017), Betsson (from July 2022) and Betfair (from November 2023). One row per match: 1X2, Over/Under goals and Asian handicap, plus the half-time markets of Bet365, each price with the time it was recorded (UTC), next to the score.
 
-⚽ **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/hethzg?utm_source=github&utm_medium=repo&utm_campaign=intl_premium&utm_content=readme_top)** — 11,118 matches, 18 competitions, 2016–2026.
-
-## Custom extracts: your competitions, your bookmakers
-
-The full product shows the full range of what I hold. Its 5 bookmakers are my own deliberate selection, made to keep the file readable: every bettor has their own reference books, often the local operators of their country. Other international and local bookmakers are available for many competitions, and you can keep only the competitions, seasons and markets you need. Send your list (competitions, seasons, bookmakers, markets) to [contact@oliviersportsdata.com](mailto:contact@oliviersportsdata.com): I confirm the coverage first, then build the extract from the same data, with the same checks.
-
----
-
-## In this repository
-
-| Path | What it is |
-|---|---|
-| `sample/` | The free 20-match sample: same files, same columns as the full product |
-| `Intl_Verify_Before_You_Buy.ipynb` | *Verify before you buy*: every figure of the listing recomputed on the **full** product, outputs included |
-
-Also on [Hugging Face](https://huggingface.co/datasets/oliviersportsdata/International-Football-Timestamped-Odds-Pinnacle-Match-Stats), with a table viewer, and on [Kaggle](https://www.kaggle.com/datasets/oliviersportsdata/international-football-odds-with-pinnacle-sample/data).
+⚽ **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/hethzg?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=readme_top)** — monthly updates available
 
 ---
 
 ## What's in this sample
 
-| Table | Sample | Full product |
-|---|---:|---:|
-| Odds_Timestamped | 62,829 | 28,943,376 |
-| Minute_Stats | 9,485 | 3,037,116 |
-| Bookmaker_Snapshots | 1,370 | 661,507 |
-| Lineups | 902 | 401,511 |
-| Events | 1,171 | 365,177 |
-| Team_Stats | 40 | 22,236 |
-| Opening_Closing | 20 | 11,118 |
-| Matches | 20 | 11,118 |
+| File | Content |
+|---|---|
+| `opening_closing_sample/International_Opening_Closing_Odds_Sample.csv` | 20 matches, 142 columns, UTF-8 with BOM |
+| `opening_closing_sample/International_Opening_Closing_Odds_Sample.xlsx` | The same rows in Excel, typed |
 
-The 20 matches were picked to show the edges, not the easy cases: the latest final of each of the
-18 competitions, plus 2 matches whose kickoff time in the source is wrong. 11 went to extra time,
-7 to a penalty shoot-out.
+Finals and late-stage games, at least one per competition.
 
-| Competition | Edition | Stage | Match | Result | Note |
-|---|---|---|---|---|---|
-| UEFA Champions League | 2024/25 | Round of 16, leg 2 | Atletico Madrid – Real Madrid | 1-0 · 1-0 aet · 2-4 pens · agg 2-2 | kickoff in the source: 2025-03-13 05:14 UTC; played 2025-03-12, pre-match cut at the real start |
-| UEFA Champions League | 2025/26 | Final | PSG – Arsenal | 1-1 · 1-1 aet · 4-3 pens |  |
-| UEFA Europa League | 2025/26 | Final | SC Freiburg – Aston Villa | 0-3 |  |
-| UEFA Conference League | 2025/26 | League Phase, matchday 2 | HNK Rijeka – Sparta Prague | 1-0 | kickoff in the source: 2025-10-24 14:00 UTC; played 2025-10-23, pre-match cut at the real start |
-| UEFA Conference League | 2025/26 | Final | Crystal Palace – Rayo Vallecano | 1-0 |  |
-| UEFA Nations League | 2024/25 | Final | Portugal – Spain | 2-2 · 2-2 aet · 5-3 pens |  |
-| UEFA European Championship | 2020 | Final | Italy – England | 1-1 · 1-1 aet · 3-2 pens |  |
-| UEFA European Championship | 2024 | Final | Spain – England | 2-1 |  |
-| FIFA World Cup | 2018 | Final | France – Croatia | 4-2 | no minute-by-minute stats in 2018; no Pinnacle, Betfair or Betsson for this tournament |
-| FIFA World Cup | 2022 | Final | Argentina – France | 2-2 · 3-3 aet · 4-2 pens | the match shown quote by quote below |
-| FIFA World Cup | 2026 | Final | Spain – Argentina | 0-0 · 1-0 aet |  |
-| FIFA Club World Cup | 2025 | Final | Chelsea – PSG | 3-0 |  |
-| Copa Libertadores | 2025 | Final | Palmeiras – Flamengo | 0-1 |  |
-| Copa Sudamericana | 2025 | Final | Lanus – Atletico Mineiro | 0-0 · 0-0 aet · 5-4 pens |  |
-| Copa America | 2024 | Final | Argentina – Colombia | 0-0 · 1-0 aet |  |
-| CONCACAF Champions Cup | 2026 | Final | Toluca – Tigres UANL | 0-0 · 1-1 aet · 6-5 pens |  |
-| AFC Champions League | 2025/26 | Final | Al Ahli Jeddah – Machida Zelvia | 0-0 · 1-0 aet |  |
-| AFC Asian Cup | 2023 | Final | Jordan – Qatar | 1-3 |  |
-| CAF Champions League | 2025/26 | Final, leg 2 | FAR Rabat – Mamelodi Sundowns | 1-1 · agg 1-2 | second leg, decided on aggregate; no lineups in the source for this competition |
-| Africa Cup of Nations | 2025 | Final | Senegal – Morocco | 0-0 · 1-0 aet | kept as played: CAF later awarded the final 0-3 to Morocco |
+```python
+import pandas as pd
+df = pd.read_csv("opening_closing_sample/International_Opening_Closing_Odds_Sample.csv", dtype={"Match_ID": str})
+```
 
-UEFA Champions League, Europa League, Conference League and Nations League, the European Championship
-(2020, 2024), the FIFA World Cup (2018, 2022, 2026) and Club World Cup, Copa Libertadores, Copa Sudamericana,
-Copa America, CONCACAF Champions Cup, AFC Champions League, AFC Asian Cup, CAF Champions League and
-Africa Cup of Nations: 9,644 club matches and 1,474 national-team matches in the full product.
+## The full file
 
----
+|  |  |
+|---|---|
+| Matches | 11,543 |
+| Competitions | 18 competitions |
+| Prices | 553,000, decimal, each with its time (UTC) |
+| Columns | 142 |
+| Format | One CSV, one Excel workbook per competition, README, list of the fixtures left out |
 
-## Book coverage (full product)
+- World Cup 2018 (64), 2022 (64) and 2026 (104)
+- Euro 2020 (51) and Euro 2024 (51)
+- Copa América, 2019, 2021 and 2024 (86)
+- Africa Cup of Nations, 2017 to 2025 (240)
+- AFC Asian Cup, 2019 and 2023 (102)
+- UEFA Nations League, 2018/19 to 2026/27 (816)
+- Champions League, 2016/17 to 2026/27 (1,462)
+- Europa League, 2016/17 to 2026/27 (1,905)
+- Conference League, 2021/22 to 2026/27 (800)
+- Copa Libertadores, 2017 to 2026 (1,247)
+- Copa Sudamericana, 2016 to 2026 (1,405)
+- CONCACAF Champions Cup, 2016/17 to 2026 (364)
+- AFC Champions League, 2016 to 2026/27 (1,205)
+- CAF Champions League, 2016 to 2026/27 (1,452)
+- FIFA Club World Cup, 2016 to 2025 (125)
 
-Coverage is not uniform. Here is what each book actually priced.
+## Coverage, book by book (full file)
 
-| Book | Quotes | Matches with a FT 1X2 close | Closing prices on |
-|---|---:|---:|---|
-| Bet365 | 20,948,125 | 10,786 (97.0 %) | all 8 markets |
-| Pinnacle | 1,601,791 | 8,243 (74.1 %) | 1X2, Asian handicap, total goals |
-| Unibet | 1,913,638 | 9,757 (87.8 %) | 1X2, total goals |
-| Betfair (Sportsbook) | 3,719,750 | 2,491 (22.4 %) | 1X2 |
-| Betsson | 760,072 | 4,218 (37.9 %) | 1X2, total goals |
+Matches with a closing price, and median time of the first and last 1X2 price before kickoff.
 
-Split: **21,777,262 in-play** (75.2 %) · **7,166,114 pre-match** (24.8 %).
-
-Markets: full-time 1X2, Asian handicap, total goals and total corners, and the same four for the
-first half. Bookmakers are always named, never aggregated. The 37 other bookmakers are in
-`Bookmaker_Snapshots`: their first and last pre-match snapshot, each with its time.
-
----
+| Book | From | 1X2 | Over/Under | Handicap | First price | Last price |
+|---|---|---:|---:|---:|---:|---:|
+| Pinnacle | Sep 2018 | 8,580 | 8,621 | 3,837 | 3 days | 2 minutes |
+| Bet365 | Aug 2016 | 11,191 | 11,183 | 11,182 | 6 days | 22 minutes |
+| Unibet | Apr 2017 | 10,109 | 10,152 | – | 2 days | 46 minutes |
+| Betfair (Sportsbook) | Nov 2023 | 2,836 | – | – | 7 days | 5 minutes |
+| Betsson | Jul 2022 | 4,554 | 3,732 | – | 42 hours | 7 minutes |
 
 ## Said plainly
 
 Stated up front rather than discovered after paying.
 
-- **Not collected for three tournaments:** UEFA European Championship 2020 has no Betfair or Betsson,
-  FIFA World Cup 2018 no Pinnacle, Betfair or Betsson, FIFA World Cup 2022 no Betfair.
-- **A closing quote is the last pre-match price recorded.** Median gap to kickoff on FT 1X2:
-  Pinnacle 3 min, Betfair 5 min, Betsson 7 min, Bet365 23 min, Unibet 48 min. That is why every
-  book has its own closing time.
-- **The other bookmakers' table is a dated snapshot, not a closing price:** the source keeps three
-  snapshots per book (first price, around kickoff, last price). Check `Minutes_Before_Kickoff`.
-- **Lineups are almost absent from the source for the CAF Champions League** (0.1 % of matches).
-- **Data starts on 2016-08-31:** Copa Sudamericana 2016, CAF Champions League 2016, CONCACAF
-  Champions Cup 2016/17 and AFC Champions League 2016 are partial editions, listed in the README.
-- **8 source events were removed** (duplicates, a match of another competition, isolated qualifiers),
-  each listed with its evidence in `sample/README.md`. Results awarded after the match are kept as played.
-- **Odds are UTC and come from one provider.** No cross-provider reconciliation is claimed.
+- Not every bookmaker covers the whole period. Bet365: from August 2016. Unibet: from April 15, 2017. Pinnacle: from September 27, 2018, and from June 23, 2023 for the handicap. Betsson: from July 3, 2022. Betfair: from November 3, 2023.
+- Known gaps, with no price or almost none: Pinnacle from August 22 to December 7, 2023; Betfair from October 22, 2024 to September 15, 2025. From late June to August 23, 2026, only Bet365 has prices, without its half-time 1X2. So for the World Cup 2026, Bet365 covers the 104 matches, the four other books only the group stage, in part.
+- The opening is the first price recorded, not always the first one published. Median on the 1X2: Bet365 6 days before kickoff, Pinnacle 3 days, Betfair 7 days, Unibet 2 days, Betsson 42 hours.
+- One opening and one closing price per market, not every move in between. No live odds.
+- Betfair is the Sportsbook, not the Exchange: 1X2 only. Unibet and Betsson: 1X2 and Over/Under, no handicap.
+- Half-time markets: Bet365 only. Over/Under from December 2016 (none from November 2019 to August 2020), 1X2 from January 2018, handicap from August 2020.
+- Half-time score missing on 293 matches, nearly all in the older African and Asian club cups.
+- 331 matches have no price at all: they stay in the file with their score.
+- Bet365's Over/Under since October 26, 2025: the source often shifted the line by 0.25 goal. 44 openings and closings were corrected against Pinnacle and Betsson; 60 others could not be checked and are kept as published.
+- Odds settle on the 90 minutes: extra time is in separate columns.
+- The data starts on August 28, 2016, so the seasons under way on that date are incomplete. It runs through November 30, 2026.
+- No corners, cards, player props or match statistics here: corners and cards are in separate files.
 
----
+## One real match
 
-## What in-play looks like, in this sample
+PSG – Arsenal (Champions League final), May 30, 2026, kickoff 16:00 UTC, 1–1 after 90 minutes. Price of PSG to win:
 
-Argentina 2-2 France, FIFA World Cup final, 18 December 2022. Bet365 full-time 1X2 (the 90-minute
-market), in-play, around each goal. Every row is in `sample/odds_timestamped/Intl_Odds_Timestamped_WC_2022.csv.gz`.
+| Book | Opening | at (UTC) | Closing | at (UTC) |
+|---|---|---|---|---|
+| Pinnacle | 2.20 | May 6, 21:23 | 2.52 | May 30, 15:58 |
+| Bet365 | 2.05 | May 7, 00:07 | 2.45 | May 30, 15:35 |
+| Unibet | 2.35 | May 28, 03:29 | 2.48 | May 30, 15:44 |
+| Betfair | 2.20 | May 23, 16:08 | 2.40 | May 30, 15:46 |
+| Betsson | 2.50 | May 30, 15:44 | 2.50 | May 30, 15:59 |
 
-| Timestamp (UTC) | Min | Score | Argentina | Draw | France |
-|---|---:|---|---:|---:|---:|
-| 2022-12-18T15:05:38Z |  | 0-0 | 2.625 | 3.1 | 2.875 |
-| 2022-12-18T15:22:32Z | 17 | 0-0 | suspended | | |
-| 2022-12-18T15:23:15Z | 18 | 1-0 | 1.5 | 3.75 | 8 |
-| 2022-12-18T15:35:33Z | 35 | 1-0 | suspended | | |
-| 2022-12-18T15:35:57Z | 35 | 2-0 | 1.083 | 9.5 | 29 |
-| 2022-12-18T16:42:10Z | 79 | 2-0 | suspended | | |
-| 2022-12-18T16:42:22Z | 79 | 2-1 | 1.181 | 5 | 41 |
-| 2022-12-18T16:43:50Z | 81 | 2-1 | suspended | | |
-| 2022-12-18T16:43:58Z | 81 | 2-2 | 3.6 | 1.533 | 8 |
+## Every price move, live odds, corners, stats: custom files
 
-144 in-play Bet365 1X2 quotes on this match alone, and 349 Pinnacle quotes before kickoff. The
-Matches row carries the rest of the story: 2-2 after 90 minutes, 3-3 after extra time, 4-2 on
-penalties, Neutral_Venue = 1.
+The other files of this repository show what I hold beyond the opening and the closing: every price move before and during the match, corners, line-ups, events, team and minute-by-minute statistics, bookmaker snapshots, on a few matches. They are not part of the opening & closing file: I deliver them as custom files.
 
-```python
-import pandas as pd
+The 5 bookmakers of the file are my own deliberate selection, made to keep it readable: other international and local bookmakers are available for many competitions, and you can keep only the countries, leagues, seasons and markets you need. Send your list (competitions, seasons, bookmakers, markets) to [contact@oliviersportsdata.com](mailto:contact@oliviersportsdata.com): I confirm the coverage first, then build the file from the same data, with the same checks.
 
-o = pd.read_csv("sample/odds_timestamped/Intl_Odds_Timestamped_WC_2022.csv.gz", dtype={"Match_ID": str})
-live = o[(o.Match_ID == "6025486") & (o.Book == "Bet365") &
-         (o.Market == "FT_1X2") & (o.Phase == "In-play")]
-print(live[["Timestamp_UTC", "Minute", "Score_Home", "Score_Away",
-            "Price_Home", "Price_Draw", "Price_Away", "Suspended"]].to_string())
-```
+## In this repository
 
----
+| Path | What it is |
+|---|---|
+| `opening_closing_sample/` | The free 20-match sample of the opening & closing file |
+| `sample/` | A few matches in the format of my custom files: every price move, live odds, corners, line-ups, events, statistics |
+| `Intl_Verify_Before_You_Buy.ipynb` | Notebook on the timestamped data the custom files are cut from (October 2026) |
 
-## Eight tables, one key
-
-Everything joins on `Match_ID`. No fuzzy name matching.
-
-| File | One row per | Key content |
-|---|---|---|
-| `Intl_Matches.csv` / `.xlsx` | match | edition, stage, matchday, leg, kickoff, scores 90' / AET / penalties, aggregate, neutral venue, formations, managers, referee, venue |
-| `Intl_Opening_Closing_Odds.csv` / `.xlsx` | match | open and close per book and market, each with its time |
-| `odds_timestamped/` (18 × `.csv.gz`) | price update | book, market, phase, prices, line, score, clock, suspension, UTC, epoch |
-| `bookmaker_snapshots/` (18 × `.csv.gz`) | snapshot | 37 more books: first and last pre-match snapshot, with minutes before kickoff |
-| `Intl_Team_Stats.csv` / `.xlsx` | match × team | 29 metrics incl. xG |
-| `lineups/` (18 × `.csv.gz`) | player × match | starters, subs, shirt, position |
-| `events/` (18 × `.csv.gz`) | event | 13 event types with minute and player |
-| `minute_stats/` (18 × `.csv.gz`) | stat × minute | running stats minute by minute |
-
-The complete column dictionary, the editions and stages of every competition, the coverage tables and
-the integrity notes are in `sample/README.md`, the README shipped with the product.
-
-**Nothing a spreadsheet can reinterpret.** Scores, minutes and shoot-outs are separate integer
-columns. Timestamps are full ISO 8601 with the T and the Z, plus an epoch. Formations are digits
-(4231 = 4-2-3-1), so 4-4-2 never becomes 4 April 2002. Editions read 2016/17 or 2019. Every cell
-was audited against Excel auto-conversion patterns at write time: zero risky cells. A closing price
-is never an in-play price.
+Also on [Hugging Face](https://huggingface.co/datasets/oliviersportsdata/International-Football-Timestamped-Odds-Pinnacle-Match-Stats), with a table viewer.
 
 ---
 
 ## Licence
 
 Sample: free to explore and evaluate.
-Full product: single commercial user. Use the data as you wish, including the models, predictions and products you sell.
+Full file: single commercial user. Use the data as you wish, including the models, predictions and products you sell.
 Redistribution and resale of the files, or of the raw data in another format, are not permitted.
 
 **This public sample is free. If you are evaluating a purchase, I can also prepare a short tailored sample once we have agreed on the scope and the price: up to 25 matches, either from a list of your choice or picked at random by me within the scope described in your message. Larger or multi-season custom extracts are paid services.**
@@ -185,9 +119,7 @@ A question before buying: contact@oliviersportsdata.com
 
 ---
 
-👉 ⚽ **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/hethzg?utm_source=github&utm_medium=repo&utm_campaign=intl_premium&utm_content=readme_bottom)** 👈
-
----
+👉 ⚽ **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/hethzg?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=readme_bottom)** 👈
 
 *Olivier Sports Data — From Chicken Area 🐔*
 Hand-built historical sports market data.

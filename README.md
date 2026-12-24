@@ -6,6 +6,8 @@ The full file: 11,543 football matches from the World Cup, the Euro, the Champio
 
 ⚽ **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/international-football-opening-closing-odds/?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=whop_readme_top)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/hethzg?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=readme_top) — monthly updates available
 
+🎯 **Only need one competition?** The [Champions League](https://whop.com/oliviersportsdata/champions-league-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=one_champions_league_top) and the [Europa League](https://whop.com/oliviersportsdata/europa-league-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=one_europa_league_top) are also sold on their own: see [the table below](#one-competition-at-a-time).
+
 ---
 
 ## What's in this sample
@@ -48,6 +50,19 @@ df = pd.read_csv("opening_closing_sample/International_Opening_Closing_Odds_Samp
 - CAF Champions League, 2016 to 2026/27 (1,452)
 - FIFA Club World Cup, 2016 to 2025 (125)
 
+## One competition at a time
+
+These competitions are also sold on their own: one file for the match odds, another for the corners and cards. Monthly updates are available for each file.
+
+| Competition | Opening & closing odds | Corners & cards odds |
+|---|---|---|
+| Champions League | [Whop](https://whop.com/oliviersportsdata/champions-league-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=one_champions_league_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/vcphjk?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=one_champions_league_gumroad) | [Whop](https://whop.com/oliviersportsdata/champions-league-corners-cards-odds-pinnacle-2021-2026/?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=corners_champions_league_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/iptnpx?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=corners_champions_league_gumroad) |
+| Europa League | [Whop](https://whop.com/oliviersportsdata/europa-league-opening-closing-odds-pinnacle-4-books-2020-2026/?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=one_europa_league_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/ytssnlx?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=one_europa_league_gumroad) | [Whop](https://whop.com/oliviersportsdata/europa-league-corners-cards-odds-pinnacle-2021-2026/?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=corners_europa_league_whop) · [Gumroad](https://sportsdataolivier.gumroad.com/l/ltmlih?utm_source=github&utm_medium=repo&utm_campaign=intl_open_close&utm_content=corners_europa_league_gumroad) |
+
+- **Opening & closing odds**: from the 2020/21 season, Pinnacle, Bet365, 1xBet and Unibet at the opening and at the closing, Betfair Exchange at the closing. 1X2, Over/Under goals and Asian handicap, each price with its time (UTC).
+- **Corners & cards odds**: from the 2021/22 season, Pinnacle's opening and closing odds with their times, next to the count the bets were settled on. Free sample: [25 matches, 21 competitions](https://github.com/ovignez-hash/football-corners-cards-odds-pinnacle).
+- This pack goes further back, to August 2016, and its five books are not exactly the same: Betsson and Betfair Sportsbook instead of 1xBet and Betfair Exchange.
+
 ## Coverage, book by book (full file)
 
 Matches with a closing price, and median time of the first and last 1X2 price before kickoff.
@@ -75,7 +90,7 @@ Stated up front rather than discovered after paying.
 - Bet365's Over/Under since October 26, 2025: the source often shifted the line by 0.25 goal. 44 openings and closings were corrected against Pinnacle and Betsson; 60 others could not be checked and are kept as published.
 - Odds settle on the 90 minutes: extra time is in separate columns.
 - The data starts on August 28, 2016, so the seasons under way on that date are incomplete. It runs through November 30, 2026.
-- No corners, cards, player props or match statistics here: corners and cards are in separate files.
+- No corners, cards, player props or match statistics here: corners and cards are in [separate files, one per competition](#one-competition-at-a-time).
 
 ## One real match
 

@@ -28,7 +28,7 @@ df = pd.read_csv("opening_closing_sample/International_Opening_Closing_Odds_Samp
 |---|---|
 | Matches | 11,543 |
 | Competitions | 18 competitions |
-| Prices | 553,000, decimal, each with its time (UTC) |
+| Prices | 552,973, decimal, each with its time (UTC) |
 | Columns | 142 |
 | Format | One CSV, one Excel workbook per competition, README, list of the fixtures left out |
 
@@ -54,10 +54,10 @@ Matches with a closing price, and median time of the first and last 1X2 price be
 
 | Book | From | 1X2 | Over/Under | Handicap | First price | Last price |
 |---|---|---:|---:|---:|---:|---:|
-| Pinnacle | Sep 2018 | 8,580 | 8,621 | 3,837 | 3 days | 2 minutes |
+| Pinnacle | Sep 2018 | 8,579 | 8,621 | 3,837 | 3 days | 2 minutes |
 | Bet365 | Aug 2016 | 11,191 | 11,183 | 11,182 | 6 days | 22 minutes |
-| Unibet | Apr 2017 | 10,109 | 10,152 | – | 2 days | 46 minutes |
-| Betfair (Sportsbook) | Nov 2023 | 2,836 | – | – | 7 days | 5 minutes |
+| Unibet | Apr 2017 | 10,110 | 10,152 | – | 2 days | 46 minutes |
+| Betfair (Sportsbook) | Nov 2023 | 2,827 | – | – | 7 days | 9 minutes |
 | Betsson | Jul 2022 | 4,554 | 3,732 | – | 42 hours | 7 minutes |
 
 ## Said plainly
@@ -68,7 +68,7 @@ Stated up front rather than discovered after paying.
 - Known gaps, with no price or almost none: Pinnacle from August 22 to December 7, 2023; Betfair from October 22, 2024 to September 15, 2025. From late June to August 23, 2026, only Bet365 has prices, without its half-time 1X2. So for the World Cup 2026, Bet365 covers the 104 matches, the four other books only the group stage, in part.
 - The opening is the first price recorded, not always the first one published. Median on the 1X2: Bet365 6 days before kickoff, Pinnacle 3 days, Betfair 7 days, Unibet 2 days, Betsson 42 hours.
 - One opening and one closing price per market, not every move in between. No live odds.
-- Betfair is the Sportsbook, not the Exchange: 1X2 only. Unibet and Betsson: 1X2 and Over/Under, no handicap.
+- Betfair is the Sportsbook, not the Exchange: 1X2 only. Until December 17, 2025 the source recorded two Betfair price lists one after the other: only the main one, with the better prices, is used. Unibet and Betsson: 1X2 and Over/Under, no handicap.
 - Half-time markets: Bet365 only. Over/Under from December 2016 (none from November 2019 to August 2020), 1X2 from January 2018, handicap from August 2020.
 - Half-time score missing on 293 matches, nearly all in the older African and Asian club cups.
 - 331 matches have no price at all: they stay in the file with their score.
